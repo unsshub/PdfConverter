@@ -1,0 +1,8 @@
+{
+  "name": "PDF Converter Pro",
+  "description": "Full-stack PDF management tool for splitting, merging, and converting PDFs to Word/Excel with interactive page selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
